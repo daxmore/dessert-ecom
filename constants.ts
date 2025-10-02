@@ -1,0 +1,78 @@
+
+import type { Dessert } from './types';
+
+export const DESSERTS: Dessert[] = [
+  {
+    id: 1,
+    name: "Velvet Rosé Cupcake",
+    tagline: "A delicate rose-infused delight.",
+    description: "Our signature cupcake, a soft red velvet sponge infused with a hint of rosewater, topped with a creamy cheese frosting and delicate sugar petals. A true taste of romance.",
+    price: 199,
+    imageUrl: "https://picsum.photos/id/102/400/400",
+    ingredients: ["Flour", "Cocoa Powder", "Rosewater", "Cream Cheese", "Sugar"],
+  },
+  {
+    id: 2,
+    name: "Chocolate Lava Kiss",
+    tagline: "An eruption of pure bliss.",
+    description: "A decadent dark chocolate cake with a molten, gooey center. Served warm, this dessert is a chocolate lover's dream, perfect for sharing a special moment.",
+    price: 299,
+    imageUrl: "https://picsum.photos/id/20/400/400",
+    ingredients: ["Dark Chocolate", "Butter", "Eggs", "Sugar", "Flour"],
+  },
+  {
+    id: 3,
+    name: "Strawberry Dream Tart",
+    tagline: "Freshness in every bite.",
+    description: "A crisp, buttery tart shell filled with a light vanilla pastry cream and topped with a glistening arrangement of fresh, juicy strawberries. A classic confection perfected.",
+    price: 249,
+    imageUrl: "https://picsum.photos/id/1080/400/400",
+    ingredients: ["Strawberries", "Pastry Cream", "Butter", "Flour", "Vanilla"],
+  },
+  {
+    id: 4,
+    name: "Peach Cobbler Parfait",
+    tagline: "Summer sweetness, layered.",
+    description: "Layers of spiced peach compote, crunchy oat crumble, and velvety mascarpone cream. A comforting yet elegant dessert served in a beautiful glass.",
+    price: 229,
+    imageUrl: "https://picsum.photos/id/1041/400/400",
+    ingredients: ["Peaches", "Oats", "Cinnamon", "Mascarpone", "Brown Sugar"],
+  },
+  {
+    id: 5,
+    name: "Macaron Assortment",
+    tagline: "A rainbow of Parisian flavors.",
+    description: "A delightful selection of our handcrafted French macarons. Flavors include pistachio, raspberry, vanilla bean, salted caramel, and lavender honey. Gluten-free and utterly irresistible.",
+    price: 349,
+    imageUrl: "https://picsum.photos/id/326/400/400",
+    ingredients: ["Almond Flour", "Egg Whites", "Sugar", "Natural Flavorings"],
+  },
+  {
+    id: 6,
+    name: "Lemon Meringue Cloud",
+    tagline: "Zesty, airy, and divine.",
+    description: "A tangy and sweet lemon curd rests on a shortbread crust, topped with a mountain of toasted, fluffy Italian meringue. A perfect balance of textures and flavors.",
+    price: 279,
+    imageUrl: "https://picsum.photos/id/425/400/400",
+    ingredients: ["Lemons", "Sugar", "Eggs", "Butter", "Flour"],
+  },
+   {
+    id: 7,
+    name: "Royal Tiramisu",
+    tagline: "An Italian classic, reborn.",
+    description: "Espresso-soaked ladyfingers layered with a rich and airy zabaglione cream, dusted with premium cocoa powder. A sophisticated pick-me-up.",
+    price: 319,
+    imageUrl: "https://picsum.photos/id/367/400/400",
+    ingredients: ["Ladyfingers", "Espresso", "Mascarpone", "Eggs", "Cocoa"],
+  },
+  {
+    id: 8,
+    name: "Strawberry Cheesecake",
+    tagline: "Creamy, fresh, and made with real strawberries.",
+    description: "A classic New York-style cheesecake with a buttery graham cracker crust, topped with a luscious fresh strawberry sauce. A timeless dessert that's both elegant and comforting.",
+    price: 699,
+    oldPrice: 899,
+    imageUrl: "https://picsum.photos/id/1060/400/400",
+    ingredients: ["Cream Cheese", "Graham Crackers", "Fresh Strawberries", "Sugar", "Eggs"],
+  }
+];
